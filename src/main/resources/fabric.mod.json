@@ -6,9 +6,9 @@
   "description": "Reworks and adds content to Minecraft in themed waves. The goal is to culminate in a cohesive, enhanced vanilla experience.",
   "authors": [
     "brionnarte",
-    "ianaduarte",
     "VitreousGlassy",
-    "CraftedByWooly"
+    "CraftedByWooly",
+    "ianaduarte"
   ],
   "contact": {
     "homepage": "https://fabricmc.net/",
@@ -34,7 +34,7 @@
   "accessWidener": "featureful.classtweaker",
   "depends": {
     "fabricloader": ">=0.20.1",
-    "minecraft": "~26.4-",
+    "minecraft": "~26.3-",
     "java": ">=25",
     "fabric-api": "*"
   }
