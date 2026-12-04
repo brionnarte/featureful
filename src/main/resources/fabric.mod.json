@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "featureful",
+  "version": "${version}",
+  "name": "Featureful",
+  "description": "Reworks and adds content to Minecraft in themed waves. The goal is to culminate in a cohesive, enhanced vanilla experience.",
+  "authors": [
+    "brionnarte",
+    "ianaduarte",
+    "VitreousGlassy",
+    "CraftedByWooly"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "MIT",
+  "icon": "assets/featureful/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.brionnarte.featureful.Featureful"
+    ],
+    "client": [
+      "com.brionnarte.featureful.FeaturefulClient"
+    ],
+    "fabric-datagen": [
+      "com.brionnarte.featureful.FeaturefulDataGenerator"
+    ]
+  },
+  "mixins": [
+    "featureful.mixins.json"
+  ],
+  "accessWidener": "featureful.classtweaker",
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4-",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

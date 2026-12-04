@@ -1,0 +1,68 @@
+{
+  "item.conch_shell.sound.0": {
+    "sounds": [
+      "featureful:item/conch_shell/pour"
+    ],
+    "subtitle": "sound.featureful.item.conch_shell.play"
+  },
+  "item.conch_shell.sound.1": {
+    "sounds": [
+      "featureful:item/conch_shell/roar"
+    ],
+    "subtitle": "sound.featureful.item.conch_shell.play"
+  },
+  "item.conch_shell.sound.2": {
+    "sounds": [
+      "featureful:item/conch_shell/shine"
+    ],
+    "subtitle": "sound.featureful.item.conch_shell.play"
+  },
+  "item.glider.boost": {
+    "sounds": [
+      "featureful:item/glider/boost"
+    ],
+    "subtitle": "sound.featureful.item.glider.boost"
+  },
+  "item.glider.gliding": {
+    "sounds": [
+      "featureful:item/glider/gliding1",
+      "featureful:item/glider/gliding2",
+      "featureful:item/glider/gliding3",
+      "featureful:item/glider/gliding4",
+      "featureful:item/glider/gliding5"
+    ],
+    "subtitle": "sound.featureful.item.glider.gliding"
+  },
+  "item.glider.start_using": {
+    "sounds": [
+      "featureful:item/glider/start_using1",
+      "featureful:item/glider/start_using2",
+      "featureful:item/glider/start_using3"
+    ],
+    "subtitle": "sound.featureful.item.glider.start_using"
+  },
+  "item.glider.stop_using": {
+    "sounds": [
+      "featureful:item/glider/stop_using1",
+      "featureful:item/glider/stop_using2",
+      "featureful:item/glider/stop_using3"
+    ],
+    "subtitle": "sound.featureful.item.glider.stop_using"
+  },
+  "item.trident.attack": {
+    "sounds": [
+      "item/spear/attack1",
+      "item/spear/attack2",
+      "item/spear/attack3"
+    ],
+    "subtitle": "sound.featureful.item.trident.attack"
+  },
+  "music_disc.creep": {
+    "sounds": [
+      {
+        "name": "featureful:music_disc/creep",
+        "stream": true
+      }
+    ]
+  }
+}

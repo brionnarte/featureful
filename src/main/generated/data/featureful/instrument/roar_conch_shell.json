@@ -1,0 +1,8 @@
+{
+  "description": {
+    "translate": "instrument.featureful.roar_conch_shell"
+  },
+  "range": 256.0,
+  "sound_event": "featureful:item.conch_shell.sound.1",
+  "use_duration": 7.0
+}

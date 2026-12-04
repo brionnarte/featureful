@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spear_in_hand",
+  "textures": {
+    "layer0": "featureful:item/sunken_trident_in_hand"
+  }
+}

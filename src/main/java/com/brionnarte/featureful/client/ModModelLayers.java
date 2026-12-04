@@ -1,0 +1,18 @@
+package com.brionnarte.featureful.client;
+
+import com.brionnarte.featureful.Featureful;
+import com.brionnarte.featureful.client.model.GliderModel;
+import net.fabricmc.fabric.api.client.rendering.v1.ModelLayerRegistry;
+import net.minecraft.client.model.geom.ModelLayerLocation;
+
+public class ModModelLayers {
+    public static final ModelLayerLocation GLIDER = createMain("glider");
+
+    private static ModelLayerLocation createMain(String name) {
+        return new ModelLayerLocation(Featureful.id(name), "main");
+    }
+
+    public static void registerModelLayers() {
+        ModelLayerRegistry.registerModelLayer(GLIDER, GliderModel::createLayer);
+    }
+}

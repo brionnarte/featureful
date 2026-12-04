@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "spawned_phantoms": {
+      "trigger": "featureful:spawned_phantoms"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.alterna.spawn_phantoms.description"
+    },
+    "icon": {
+      "id": "minecraft:phantom_membrane"
+    },
+    "title": {
+      "translate": "advancement.alterna.spawn_phantoms.title"
+    }
+  },
+  "requirements": [
+    [
+      "spawned_phantoms"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "package": "com.brionnarte.featureful.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ClearAllStatusEffectsConsumeEffectMixin",
+    "ConduitBlockEntityMixin",
+    "DrownedMixin",
+    "DrownedTridentAttackGoalMixin",
+    "EntityMixin",
+    "HappyGhastMixin",
+    "LivingEntityMixin",
+    "PhantomSpawnerMixin",
+    "PhantomSweepAttackGoalMixin",
+    "ThrownTridentMixin",
+    "TridentItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "AvatarRendererMixin",
+    "HumanoidMobRendererMixin",
+    "HumanoidModelMixin",
+    "ItemInHandLayerMixin",
+    "LocalPlayerMixin",
+    "ThrownTridentRendererMixin"
+  ]
+}

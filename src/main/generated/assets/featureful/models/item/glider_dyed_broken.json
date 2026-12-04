@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "featureful:item/glider_dyed_broken_overlay",
+    "layer1": "featureful:item/glider_dyed_broken"
+  }
+}

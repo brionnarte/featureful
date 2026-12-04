@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "featureful:item/conch_shell"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "featureful:item/conch_shell_blowing"
+    },
+    "property": "minecraft:using_item"
+  }
+}
