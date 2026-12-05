@@ -7,13 +7,13 @@
   },
   "display": {
     "description": {
-      "translate": "advancement.alterna.glide_over_campfire.description"
+      "translate": "advancement.featureful.glide_over_campfire.description"
     },
     "icon": {
       "id": "featureful:glider"
     },
     "title": {
-      "translate": "advancement.alterna.glide_over_campfire.title"
+      "translate": "advancement.featureful.glide_over_campfire.title"
     }
   },
   "requirements": [

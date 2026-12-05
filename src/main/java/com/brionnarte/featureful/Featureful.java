@@ -5,6 +5,7 @@ import com.brionnarte.featureful.event.ModCreativeTabModifiers;
 import com.brionnarte.featureful.event.ModLootModifiers;
 import com.brionnarte.featureful.registry.*;
 import net.fabricmc.api.ModInitializer;
+import net.minecraft.client.Minecraft;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -15,6 +16,10 @@ public class Featureful implements ModInitializer {
 
     public static Identifier id(String path) {
         return Identifier.fromNamespaceAndPath(MOD_ID, path);
+    }
+
+    public static boolean isPackLoaded(String packName) {
+        return Minecraft.getInstance().getResourcePackRepository().getSelectedIds().contains(id(packName).toString());
     }
 
     @Override

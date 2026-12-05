@@ -14,13 +14,13 @@
   },
   "display": {
     "description": {
-      "translate": "advancement.alterna.get_sunken_trident.description"
+      "translate": "advancement.featureful.get_sunken_trident.description"
     },
     "icon": {
       "id": "featureful:sunken_trident"
     },
     "title": {
-      "translate": "advancement.alterna.get_sunken_trident.title"
+      "translate": "advancement.featureful.get_sunken_trident.title"
     }
   },
   "requirements": [

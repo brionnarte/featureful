@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:adventure/root",
+  "parent": "minecraft:adventure/sleep_in_bed",
   "criteria": {
     "spawned_phantoms": {
       "trigger": "featureful:spawned_phantoms"
@@ -7,13 +7,13 @@
   },
   "display": {
     "description": {
-      "translate": "advancement.alterna.spawn_phantoms.description"
+      "translate": "advancement.featureful.spawn_phantoms.description"
     },
     "icon": {
-      "id": "minecraft:phantom_membrane"
+      "id": "minecraft:red_bed"
     },
     "title": {
-      "translate": "advancement.alterna.spawn_phantoms.title"
+      "translate": "advancement.featureful.spawn_phantoms.title"
     }
   },
   "requirements": [

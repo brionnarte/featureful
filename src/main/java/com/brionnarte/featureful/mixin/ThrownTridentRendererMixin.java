@@ -1,5 +1,6 @@
 package com.brionnarte.featureful.mixin;
 
+import com.brionnarte.featureful.Featureful;
 import com.brionnarte.featureful.client.ModRenderStateData;
 import com.brionnarte.featureful.registry.ModAttachments;
 import com.mojang.blaze3d.vertex.PoseStack;
@@ -28,11 +29,12 @@ public class ThrownTridentRendererMixin {
         if (item == null || item.isEmpty()) return;
 
         Boolean isVanillaItem = state.getData(ModRenderStateData.IS_VANILLA_ITEM);
-        if (isVanillaItem == null || !isVanillaItem || Minecraft.getInstance().getResourcePackRepository().getSelectedIds().contains("featureful:trident")) {
+        if (isVanillaItem == null || !isVanillaItem || Featureful.isPackLoaded("trident")) {
             poseStack.pushPose();
             poseStack.rotateDegrees(Axis.YP, state.yRot - 90.0f);
+            poseStack.translate(0.0, 0.2, 0.0);
             poseStack.rotateDegrees(Axis.ZP, state.xRot - 90.0f);
-            poseStack.translate(0.0, -1.0, 0.0);
+            poseStack.translate(0.0, -0.5, -0.125);
             item.submit(poseStack, submitNodeCollector, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor);
             poseStack.popPose();
             ci.cancel();
