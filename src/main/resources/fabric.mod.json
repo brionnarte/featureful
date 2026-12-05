@@ -8,11 +8,12 @@
     "brionnarte",
     "VitreousGlassy",
     "CraftedByWooly",
-    "ianaduarte"
+    "ianaduarte",
+    "Decadenza"
   ],
   "contact": {
-    "homepage": "https://fabricmc.net/",
-    "sources": "https://github.com/FabricMC/fabric-example-mod"
+    "homepage": "https://modrinth.com/mod/featureful",
+    "sources": "https://github.com/brionnarte/featureful"
   },
   "license": "MIT",
   "icon": "assets/featureful/icon.png",
