@@ -15,7 +15,7 @@ public class FeaturefulClient implements ClientModInitializer {
     public void onInitializeClient() {
         ModBuiltinPacks.registerBuiltinPacks();
         ModModelLayers.registerModelLayers();
-        LivingEntityRenderLayerRegistrationCallback.EVENT.register((entityType, entityRenderer, registrationHelper, context) -> {
+        LivingEntityRenderLayerRegistrationCallback.EVENT.register((_, entityRenderer, registrationHelper, context) -> {
             if (entityRenderer instanceof AvatarRenderer<?> avatarRenderer) {
                 registrationHelper.register(new GliderLayer<>(avatarRenderer, context.getModelSet()));
             }
