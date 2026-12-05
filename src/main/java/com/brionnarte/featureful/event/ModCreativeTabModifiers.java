@@ -1,6 +1,7 @@
 package com.brionnarte.featureful.event;
 
 import com.brionnarte.featureful.data.tag.ModInstrumentTags;
+import com.brionnarte.featureful.registry.ModBlocks;
 import com.brionnarte.featureful.registry.ModItems;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTabOutput;
@@ -15,6 +16,11 @@ public class ModCreativeTabModifiers {
     }
 
     public static void initialize() {
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS).register(
+                output -> {
+                    output.insertAfter(Items.SNIFFER_EGG, ModBlocks.SUSPICIOUS_SNIFFER_EGG);
+                }
+        );
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(
                 output -> {
                     output.insertBefore(Items.ELYTRA, ModItems.GLIDER);
@@ -22,10 +28,15 @@ public class ModCreativeTabModifiers {
                     output.getContext().holders().lookup(Registries.INSTRUMENT).ifPresent(instruments -> generateInstrumentTypes(output, instruments, ModItems.CONCH_SHELL, ModInstrumentTags.CONCH_SHELLS));
                 }
         );
-
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT).register(
                 output -> {
                     output.insertBefore(Items.TRIDENT, ModItems.SUNKEN_TRIDENT);
+                }
+        );
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(
+                output -> {
+                    output.insertAfter(Items.BLUE_EGG, ModItems.SNIFFER_EGGSHELL);
                 }
         );
     }

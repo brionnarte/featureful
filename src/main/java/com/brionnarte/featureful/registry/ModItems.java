@@ -19,6 +19,7 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.*;
 import net.minecraft.world.item.enchantment.Repairable;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
 import java.util.Optional;
 import java.util.function.Function;
@@ -44,6 +45,9 @@ public class ModItems {
             .rarity(Rarity.UNCOMMON)
             .stacksTo(1)
             .delayedComponent(DataComponents.INSTRUMENT, context -> new InstrumentComponent(context.getOrThrow(Instruments.PONDER_GOAT_HORN))));
+    public static final Item SNIFFER_EGGSHELL = register(ModItemIds.SNIFFER_EGGSHELL, Item::new, new Item.Properties()
+            .rarity(Rarity.UNCOMMON)
+            .compostable(ContextIntProviders.COMPOSTABLE_MEDIUM));
     public static final Item MUSIC_DISC_CREEP = register(ModItemIds.MUSIC_DISC_CREEP, Item::new, new Item.Properties()
             .stacksTo(1)
             .rarity(Rarity.RARE)

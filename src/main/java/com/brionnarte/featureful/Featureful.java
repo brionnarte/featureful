@@ -25,6 +25,7 @@ public class Featureful implements ModInitializer {
     @Override
     public void onInitialize() {
         ModDataComponents.initialize();
+        ModBlocks.initialize();
         ModItems.initialize();
         ModParticleTypes.initialize();
         ModMobEffects.initialize();

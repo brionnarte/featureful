@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "featureful:block/suspicious_sniffer_egg"
+    }
+  }
+}

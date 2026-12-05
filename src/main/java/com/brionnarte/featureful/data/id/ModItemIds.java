@@ -9,6 +9,7 @@ public class ModItemIds {
     public static final ResourceKey<Item> GLIDER = create("glider");
     public static final ResourceKey<Item> SUNKEN_TRIDENT = create("sunken_trident");
     public static final ResourceKey<Item> CONCH_SHELL = create("conch_shell");
+    public static final ResourceKey<Item> SNIFFER_EGGSHELL = create("sniffer_eggshell");
     public static final ResourceKey<Item> MUSIC_DISC_CREEP = create("music_disc_creep");
 
     public static ResourceKey<Item> create(String name) {

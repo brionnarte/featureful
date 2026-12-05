@@ -12,6 +12,7 @@
     "LivingEntityMixin",
     "PhantomSpawnerMixin",
     "PhantomSweepAttackGoalMixin",
+    "SnifferEggBlockMixin",
     "ThrownTridentMixin",
     "TridentItemMixin"
   ],
