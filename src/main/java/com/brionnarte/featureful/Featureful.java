@@ -18,14 +18,15 @@ public class Featureful implements ModInitializer {
         return Identifier.fromNamespaceAndPath(MOD_ID, path);
     }
 
-    public static boolean isPackLoaded(String packName) {
-        return Minecraft.getInstance().getResourcePackRepository().getSelectedIds().contains(id(packName).toString());
+    public static boolean isPackLoaded(Identifier pack) {
+        return Minecraft.getInstance().getResourcePackRepository().getSelectedIds().contains(pack.toString());
     }
 
     @Override
     public void onInitialize() {
         ModDataComponents.initialize();
         ModItems.initialize();
+        ModEntityTypes.initialize();
         ModParticleTypes.initialize();
         ModMobEffects.initialize();
         ModSoundEvents.initialize();

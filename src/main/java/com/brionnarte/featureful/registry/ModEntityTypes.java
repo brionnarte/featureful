@@ -1,0 +1,42 @@
+package com.brionnarte.featureful.registry;
+
+import com.brionnarte.featureful.Featureful;
+import com.brionnarte.featureful.common.entity.Deer;
+import com.brionnarte.featureful.data.id.ModEntityTypeIds;
+import com.brionnarte.featureful.data.tag.ModBiomeTags;
+import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
+import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.entity.*;
+import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
+import net.minecraft.world.entity.animal.Animal;
+import net.minecraft.world.level.levelgen.Heightmap;
+
+public class ModEntityTypes {
+    public static final EntityType<Deer> DEER = register(
+            ModEntityTypeIds.DEER,
+            EntityType.Builder.of(Deer::new, MobCategory.CREATURE)
+                    .sized(0.75f, 1.4f),
+            Deer.createAttributes()
+    );
+
+    private static <T extends Entity> EntityType<T> register(ResourceKey<EntityType<?>> key, EntityType.Builder<T> builder) {
+        return Registry.register(BuiltInRegistries.ENTITY_TYPE, key, builder.build(key));
+    }
+
+    private static <T extends LivingEntity> EntityType<T> register(ResourceKey<EntityType<?>> key, EntityType.Builder<T> builder, AttributeSupplier.Builder attributes) {
+        EntityType<T> type = register(key, builder);
+        FabricDefaultAttributeRegistry.register(type, attributes);
+        return type;
+    }
+
+    public static void initialize() {
+        Featureful.LOGGER.info("Registering Entity Types");
+
+        SpawnPlacements.register(ModEntityTypes.DEER, SpawnPlacementTypes.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, Animal::checkAnimalSpawnRules);
+        BiomeModifications.addSpawn(BiomeSelectors.tag(ModBiomeTags.SPAWNS_DEER), MobCategory.CREATURE, ModEntityTypes.DEER, 10, 4, 4);
+    }
+}

@@ -1,8 +1,10 @@
 // 26.3	-999999999-01-01T00:00:00	Featureful/Model Definitions
 fb1bbfdd8171320dde0e9e7c4afd3080c64628bf assets/featureful/items/conch_shell.json
+6e6eb1527f8970606e6f8d5ed8108e8721e2f790 assets/featureful/items/deer_spawn_egg.json
 9a4110220ecd7814f7ee97039b47b46f11c8bea7 assets/featureful/items/glider.json
 4af12728428e5c73afc5afd2ffe4c834334f9a78 assets/featureful/items/music_disc_creep.json
 9b1ca0525718e1c66820a5fbbd45ddbc9a415b28 assets/featureful/items/sunken_trident.json
+1145d4fd031f8d318920c6f4ba271e3af7a66eef assets/featureful/models/item/deer_spawn_egg.json
 21b45240e97e4aae7873c30288aa8c1dd686c617 assets/featureful/models/item/glider.json
 41e082159ec73ceafb0ed9f7f5ca74eafedc40e5 assets/featureful/models/item/glider_broken.json
 493f55537a669bdf1784a30d786c32e0b3d9b8a4 assets/featureful/models/item/glider_dyed.json

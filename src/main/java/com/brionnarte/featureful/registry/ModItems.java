@@ -48,6 +48,8 @@ public class ModItems {
             .stacksTo(1)
             .rarity(Rarity.RARE)
             .jukeboxPlayable(ModJukeboxSongs.CREEP));
+    public static final Item DEER_SPAWN_EGG = register(ModItemIds.DEER_SPAWN_EGG, SpawnEggItem::new, new Item.Properties()
+            .spawnEgg(ModEntityTypes.DEER));
 
     private static Item register(ResourceKey<Item> itemKey, Function<Item.Properties, Item> itemFactory, Item.Properties settings) {
         Item item = itemFactory.apply(settings.setId(itemKey));

@@ -33,6 +33,7 @@ public class ModModelProvider extends FabricModelProvider {
         generateConchShell(generator, ModItems.CONCH_SHELL);
         generator.generateSpear(ModItems.SUNKEN_TRIDENT);
         generator.generateFlatItem(ModItems.MUSIC_DISC_CREEP, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.DEER_SPAWN_EGG, ModelTemplates.FLAT_ITEM);
     }
 
     private void generateConchShell(ItemModelGenerators generator, Item item) {

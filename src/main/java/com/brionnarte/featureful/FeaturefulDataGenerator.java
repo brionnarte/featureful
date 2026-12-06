@@ -14,6 +14,7 @@ public class FeaturefulDataGenerator implements DataGeneratorEntrypoint {
         FabricDataGenerator.Pack pack = generator.createPack();
 
         pack.addProvider(ModAdvancementProvider::new);
+        pack.addProvider(ModBiomeTagsProvider::new);
         pack.addProvider(ModDynamicRegistryProvider::new);
         pack.addProvider(ModInstrumentTagsProvider::new);
         pack.addProvider(ModItemTagsProvider::new);

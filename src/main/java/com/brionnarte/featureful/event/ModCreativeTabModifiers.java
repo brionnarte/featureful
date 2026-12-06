@@ -28,5 +28,11 @@ public class ModCreativeTabModifiers {
                     output.insertBefore(Items.TRIDENT, ModItems.SUNKEN_TRIDENT);
                 }
         );
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.SPAWN_EGGS).register(
+                output -> {
+                    output.insertAfter(Items.SHEEP_SPAWN_EGG, ModItems.DEER_SPAWN_EGG);
+                }
+        );
     }
 }

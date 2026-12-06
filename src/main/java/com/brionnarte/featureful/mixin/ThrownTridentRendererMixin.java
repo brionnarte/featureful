@@ -1,6 +1,7 @@
 package com.brionnarte.featureful.mixin;
 
 import com.brionnarte.featureful.Featureful;
+import com.brionnarte.featureful.client.ModBuiltinPacks;
 import com.brionnarte.featureful.client.ModRenderStateData;
 import com.brionnarte.featureful.registry.ModAttachments;
 import com.mojang.blaze3d.vertex.PoseStack;
@@ -29,7 +30,7 @@ public class ThrownTridentRendererMixin {
         if (item == null || item.isEmpty()) return;
 
         Boolean isVanillaItem = state.getData(ModRenderStateData.IS_VANILLA_ITEM);
-        if (isVanillaItem == null || !isVanillaItem || Featureful.isPackLoaded("trident")) {
+        if (isVanillaItem == null || !isVanillaItem || Featureful.isPackLoaded(ModBuiltinPacks.TRIDENT)) {
             poseStack.pushPose();
             poseStack.rotateDegrees(Axis.YP, state.yRot - 90.0f);
             poseStack.translate(0.0, 0.2, 0.0);
