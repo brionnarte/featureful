@@ -1,6 +1,6 @@
 package com.brionnarte.featureful.mixin.client;
 
-import com.brionnarte.featureful.Featureful;
+import com.brionnarte.featureful.FeaturefulClient;
 import com.brionnarte.featureful.client.ModBuiltinPacks;
 import com.brionnarte.featureful.client.ModRenderStateData;
 import com.brionnarte.featureful.registry.ModAttachments;
@@ -30,7 +30,7 @@ public class ThrownTridentRendererMixin {
         if (item == null || item.isEmpty()) return;
 
         Boolean isVanillaItem = state.getData(ModRenderStateData.IS_VANILLA_ITEM);
-        if (isVanillaItem == null || !isVanillaItem || Featureful.isPackLoaded(ModBuiltinPacks.TRIDENT)) {
+        if (isVanillaItem == null || !isVanillaItem || FeaturefulClient.isPackLoaded(ModBuiltinPacks.TRIDENT)) {
             poseStack.pushPose();
             poseStack.rotateDegrees(Axis.YP, state.yRot - 90.0f);
             poseStack.rotateDegrees(Axis.ZP, state.xRot + 225.0f);

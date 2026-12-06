@@ -9,11 +9,17 @@ import com.brionnarte.featureful.registry.ModParticleTypes;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.particle.v1.ParticleProviderRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.LivingEntityRenderLayerRegistrationCallback;
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.particle.SpellParticle;
 import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.client.renderer.entity.player.AvatarRenderer;
+import net.minecraft.resources.Identifier;
 
 public class FeaturefulClient implements ClientModInitializer {
+    public static boolean isPackLoaded(Identifier pack) {
+        return Minecraft.getInstance().getResourcePackRepository().getSelectedIds().contains(pack.toString());
+    }
+
     @Override
     public void onInitializeClient() {
         ModBuiltinPacks.registerBuiltinPacks();
