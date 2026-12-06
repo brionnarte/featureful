@@ -57,6 +57,7 @@ public class ModItems {
         return item;
     }
 
+    @SuppressWarnings("deprecation")
     public static void initialize() {
         Featureful.LOGGER.info("Registering Items");
 

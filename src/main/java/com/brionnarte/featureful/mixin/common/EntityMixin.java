@@ -1,4 +1,4 @@
-package com.brionnarte.featureful.mixin;
+package com.brionnarte.featureful.mixin.common;
 
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.animal.happyghast.HappyGhast;

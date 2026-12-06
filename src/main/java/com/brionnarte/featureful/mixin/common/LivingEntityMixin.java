@@ -1,4 +1,4 @@
-package com.brionnarte.featureful.mixin;
+package com.brionnarte.featureful.mixin.common;
 
 import com.brionnarte.featureful.common.item.GliderItem;
 import net.minecraft.world.entity.LivingEntity;

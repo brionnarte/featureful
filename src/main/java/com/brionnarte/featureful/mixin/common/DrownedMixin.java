@@ -1,4 +1,4 @@
-package com.brionnarte.featureful.mixin;
+package com.brionnarte.featureful.mixin.common;
 
 import com.brionnarte.featureful.data.tag.ModItemTags;
 import com.brionnarte.featureful.registry.ModItems;

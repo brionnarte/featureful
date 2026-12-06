@@ -1,4 +1,4 @@
-package com.brionnarte.featureful.mixin;
+package com.brionnarte.featureful.mixin.client;
 
 import com.brionnarte.featureful.client.ModRenderStateData;
 import com.mojang.blaze3d.vertex.PoseStack;

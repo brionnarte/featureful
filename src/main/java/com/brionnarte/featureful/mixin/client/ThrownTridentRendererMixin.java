@@ -1,4 +1,4 @@
-package com.brionnarte.featureful.mixin;
+package com.brionnarte.featureful.mixin.client;
 
 import com.brionnarte.featureful.Featureful;
 import com.brionnarte.featureful.client.ModBuiltinPacks;
@@ -33,9 +33,9 @@ public class ThrownTridentRendererMixin {
         if (isVanillaItem == null || !isVanillaItem || Featureful.isPackLoaded(ModBuiltinPacks.TRIDENT)) {
             poseStack.pushPose();
             poseStack.rotateDegrees(Axis.YP, state.yRot - 90.0f);
-            poseStack.translate(0.0, 0.2, 0.0);
-            poseStack.rotateDegrees(Axis.ZP, state.xRot - 90.0f);
-            poseStack.translate(0.0, -0.5, -0.125);
+            poseStack.rotateDegrees(Axis.ZP, state.xRot + 225.0f);
+            poseStack.scale(1.7f, 1.7f, 0.85f);
+            poseStack.translate(0.2, -0.25, 0.0);
             item.submit(poseStack, submitNodeCollector, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor);
             poseStack.popPose();
             ci.cancel();
@@ -46,6 +46,6 @@ public class ThrownTridentRendererMixin {
     private void extractRenderState(ThrownTrident entity, ThrownTridentRenderState state, float partialTicks, CallbackInfo ci) {
         state.setData(ModRenderStateData.ITEM, new ItemStackRenderState());
         state.setData(ModRenderStateData.IS_VANILLA_ITEM, entity.getAttachedOrElse(ModAttachments.ORIGINAL_STACK, new ItemStack(Items.TRIDENT)).is(Items.TRIDENT));
-        Minecraft.getInstance().getItemModelResolver().updateForNonLiving(state.getDataOrDefault(ModRenderStateData.ITEM, new ItemStackRenderState()), entity.getAttachedOrElse(ModAttachments.ORIGINAL_STACK, new ItemStack(Items.TRIDENT)), ItemDisplayContext.THIRD_PERSON_LEFT_HAND, entity);
+        Minecraft.getInstance().getItemModelResolver().updateForNonLiving(state.getDataOrDefault(ModRenderStateData.ITEM, new ItemStackRenderState()), entity.getAttachedOrElse(ModAttachments.ORIGINAL_STACK, new ItemStack(Items.TRIDENT)), ItemDisplayContext.NONE, entity);
     }
 }

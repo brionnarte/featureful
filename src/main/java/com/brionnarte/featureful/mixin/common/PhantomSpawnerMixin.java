@@ -1,4 +1,4 @@
-package com.brionnarte.featureful.mixin;
+package com.brionnarte.featureful.mixin.common;
 
 import com.brionnarte.featureful.registry.ModCriteria;
 import com.llamalad7.mixinextras.sugar.Local;

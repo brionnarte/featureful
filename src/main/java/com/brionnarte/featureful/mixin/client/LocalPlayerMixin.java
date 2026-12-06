@@ -1,4 +1,4 @@
-package com.brionnarte.featureful.mixin;
+package com.brionnarte.featureful.mixin.client;
 
 import com.brionnarte.featureful.common.item.GliderItem;
 import com.mojang.authlib.GameProfile;

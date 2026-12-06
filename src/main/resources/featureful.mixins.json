@@ -3,30 +3,30 @@
   "package": "com.brionnarte.featureful.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "ClearAllStatusEffectsConsumeEffectMixin",
-    "ConduitBlockEntityMixin",
-    "DrownedMixin",
-    "DrownedTridentAttackGoalMixin",
-    "EntityMixin",
-    "HappyGhastMixin",
-    "LivingEntityMixin",
-    "PhantomSpawnerMixin",
-    "PhantomSweepAttackGoalMixin",
-    "ThrownTridentMixin",
-    "TridentItemMixin"
+    "common.ClearAllStatusEffectsConsumeEffectMixin",
+    "common.ConduitBlockEntityMixin",
+    "common.DrownedMixin",
+    "common.DrownedTridentAttackGoalMixin",
+    "common.EntityMixin",
+    "common.HappyGhastMixin",
+    "common.LivingEntityMixin",
+    "common.PhantomSpawnerMixin",
+    "common.PhantomSweepAttackGoalMixin",
+    "common.ThrownTridentMixin",
+    "common.TridentItemMixin"
+  ],
+  "client": [
+    "client.AvatarRendererMixin",
+    "client.HumanoidMobRendererMixin",
+    "client.HumanoidModelMixin",
+    "client.ItemInHandLayerMixin",
+    "client.LocalPlayerMixin",
+    "client.ThrownTridentRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
   },
   "overwrites": {
     "requireAnnotations": true
-  },
-  "client": [
-    "AvatarRendererMixin",
-    "HumanoidMobRendererMixin",
-    "HumanoidModelMixin",
-    "ItemInHandLayerMixin",
-    "LocalPlayerMixin",
-    "ThrownTridentRendererMixin"
-  ]
+  }
 }

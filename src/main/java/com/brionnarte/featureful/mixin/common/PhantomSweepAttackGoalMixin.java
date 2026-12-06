@@ -1,4 +1,4 @@
-package com.brionnarte.featureful.mixin;
+package com.brionnarte.featureful.mixin.common;
 
 import net.minecraft.world.entity.monster.Phantom;
 import net.minecraft.world.entity.player.Player;

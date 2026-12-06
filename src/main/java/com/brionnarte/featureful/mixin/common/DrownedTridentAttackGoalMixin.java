@@ -1,4 +1,4 @@
-package com.brionnarte.featureful.mixin;
+package com.brionnarte.featureful.mixin.common;
 
 import com.brionnarte.featureful.data.tag.ModItemTags;
 import net.minecraft.world.entity.ai.goal.RangedAttackGoal;

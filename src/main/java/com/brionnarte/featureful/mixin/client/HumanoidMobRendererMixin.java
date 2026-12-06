@@ -1,4 +1,4 @@
-package com.brionnarte.featureful.mixin;
+package com.brionnarte.featureful.mixin.client;
 
 import com.brionnarte.featureful.client.layer.GliderLayer;
 import com.brionnarte.featureful.data.tag.ModItemTags;
