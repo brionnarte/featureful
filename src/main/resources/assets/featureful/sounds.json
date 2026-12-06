@@ -1,4 +1,120 @@
 {
+  "entity.baby_deer.ambient": {
+    "sounds": [
+      "mob/armadillo/ambient1",
+      "mob/armadillo/ambient2",
+      "mob/armadillo/ambient3",
+      "mob/armadillo/ambient4",
+      "mob/armadillo/ambient5",
+      "mob/armadillo/ambient6",
+      "mob/armadillo/ambient7",
+      "mob/armadillo/ambient8"
+    ],
+    "subtitle": "sound.featureful.entity.baby_deer.ambient"
+  },
+  "entity.baby_deer.death": {
+    "sounds": [
+      "mob/armadillo/death1",
+      "mob/armadillo/death2",
+      "mob/armadillo/death3",
+      "mob/armadillo/death4"
+    ],
+    "subtitle": "sound.featureful.entity.baby_deer.death"
+  },
+  "entity.baby_deer.eat": {
+    "sounds": [
+      "mob/armadillo/eat1",
+      "mob/armadillo/eat2",
+      "mob/armadillo/eat3"
+    ],
+    "subtitle": "sound.featureful.entity.baby_deer.eat"
+  },
+  "entity.baby_deer.hurt": {
+    "sounds": [
+      "mob/armadillo/hurt1",
+      "mob/armadillo/hurt2",
+      "mob/armadillo/hurt3",
+      "mob/armadillo/hurt4",
+      "mob/armadillo/hurt5"
+    ],
+    "subtitle": "sound.featureful.entity.baby_deer.hurt"
+  },
+  "entity.baby_deer.leap": {
+    "sounds": [
+      "mob/goat/jump1",
+      "mob/goat/jump2"
+    ],
+    "subtitle": "sound.featureful.entity.baby_deer.leap"
+  },
+  "entity.baby_deer.step": {
+    "sounds": [
+      "mob/goat/step1",
+      "mob/goat/step2",
+      "mob/goat/step3",
+      "mob/goat/step4",
+      "mob/goat/step5",
+      "mob/goat/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.deer.ambient": {
+    "sounds": [
+      "mob/armadillo/ambient1",
+      "mob/armadillo/ambient2",
+      "mob/armadillo/ambient3",
+      "mob/armadillo/ambient4",
+      "mob/armadillo/ambient5",
+      "mob/armadillo/ambient6",
+      "mob/armadillo/ambient7",
+      "mob/armadillo/ambient8"
+    ],
+    "subtitle": "sound.featureful.entity.deer.ambient"
+  },
+  "entity.deer.death": {
+    "sounds": [
+      "mob/armadillo/death1",
+      "mob/armadillo/death2",
+      "mob/armadillo/death3",
+      "mob/armadillo/death4"
+    ],
+    "subtitle": "sound.featureful.entity.deer.death"
+  },
+  "entity.deer.eat": {
+    "sounds": [
+      "mob/armadillo/eat1",
+      "mob/armadillo/eat2",
+      "mob/armadillo/eat3"
+    ],
+    "subtitle": "sound.featureful.entity.deer.eat"
+  },
+  "entity.deer.hurt": {
+    "sounds": [
+      "mob/armadillo/hurt1",
+      "mob/armadillo/hurt2",
+      "mob/armadillo/hurt3",
+      "mob/armadillo/hurt4",
+      "mob/armadillo/hurt5"
+    ],
+    "subtitle": "sound.featureful.entity.deer.hurt"
+  },
+  "entity.deer.leap": {
+    "sounds": [
+      "mob/goat/jump1",
+      "mob/goat/jump2"
+    ],
+    "subtitle": "sound.featureful.entity.deer.leap"
+  },
+  "entity.deer.step": {
+    "sounds": [
+      "mob/goat/step1",
+      "mob/goat/step2",
+      "mob/goat/step3",
+      "mob/goat/step4",
+      "mob/goat/step5",
+      "mob/goat/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
   "item.conch_shell.sound.0": {
     "sounds": [
       "featureful:item/conch_shell/pour"

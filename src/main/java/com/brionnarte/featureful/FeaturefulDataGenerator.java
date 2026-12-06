@@ -16,6 +16,7 @@ public class FeaturefulDataGenerator implements DataGeneratorEntrypoint {
         pack.addProvider(ModAdvancementProvider::new);
         pack.addProvider(ModBiomeTagsProvider::new);
         pack.addProvider(ModDynamicRegistryProvider::new);
+        pack.addProvider(ModEntityLootProvider::new);
         pack.addProvider(ModInstrumentTagsProvider::new);
         pack.addProvider(ModItemTagsProvider::new);
         pack.addProvider(ModModelProvider::new);

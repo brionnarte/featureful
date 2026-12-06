@@ -1,11 +1,12 @@
 package com.brionnarte.featureful.common.entity;
 
+import com.brionnarte.featureful.common.entity.goal.JumpWhileSprintingGoal;
+import com.brionnarte.featureful.data.tag.ModItemTags;
 import com.brionnarte.featureful.registry.ModEntityTypes;
+import com.brionnarte.featureful.registry.ModSoundEvents;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvent;
-import net.minecraft.sounds.SoundEvents;
-import net.minecraft.tags.BlockItemTags;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.AgeableMob;
 import net.minecraft.world.entity.EntitySpawnReason;
@@ -36,15 +37,16 @@ public class Deer extends Animal {
     @Override
     protected void registerGoals() {
         this.goalSelector.addGoal(0, new FloatGoal(this));
-        this.goalSelector.addGoal(1, new PanicGoal(this, 2.0));
-        this.goalSelector.addGoal(2, new BreedGoal(this, 1.0));
-        this.goalSelector.addGoal(3, new TemptGoal(this, 1.1, this::isFood, true));
-        this.goalSelector.addGoal(4, new AvoidEntityGoal<>(this, Player.class, 8.0f, 2.0, 2.0));
-        this.goalSelector.addGoal(4, new AvoidEntityGoal<>(this, AbstractIllager.class, 8.0f, 2.0, 2.0));
-        this.goalSelector.addGoal(5, new FollowParentGoal(this, 1.25));
-        this.goalSelector.addGoal(6, new WaterAvoidingRandomStrollGoal(this, 1.0));
-        this.goalSelector.addGoal(7, new LookAtPlayerGoal(this, Player.class, 6.0f));
-        this.goalSelector.addGoal(8, new RandomLookAroundGoal(this));
+        this.goalSelector.addGoal(1, new JumpWhileSprintingGoal(this, this.getLeapingSound(), 24));
+        this.goalSelector.addGoal(2, new PanicGoal(this, 2.0));
+        this.goalSelector.addGoal(3, new BreedGoal(this, 1.0));
+        this.goalSelector.addGoal(4, new TemptGoal(this, 1.1, this::isFood, true));
+        this.goalSelector.addGoal(5, new AvoidEntityGoal<>(this, Player.class, 8.0f, 2.0, 2.0));
+        this.goalSelector.addGoal(5, new AvoidEntityGoal<>(this, AbstractIllager.class, 8.0f, 2.0, 2.0));
+        this.goalSelector.addGoal(6, new FollowParentGoal(this, 1.25));
+        this.goalSelector.addGoal(7, new WaterAvoidingRandomStrollGoal(this, 1.0));
+        this.goalSelector.addGoal(8, new LookAtPlayerGoal(this, Player.class, 6.0f));
+        this.goalSelector.addGoal(9, new RandomLookAroundGoal(this));
     }
 
     @Override
@@ -59,32 +61,37 @@ public class Deer extends Animal {
 
     @Override
     protected @Nullable SoundEvent getAmbientSound() {
-        return SoundEvents.ARMADILLO_AMBIENT;
+        return this.isBaby() ? ModSoundEvents.BABY_DEER_AMBIENT : ModSoundEvents.DEER_AMBIENT;
     }
 
     @Override
     protected @Nullable SoundEvent getHurtSound(DamageSource source) {
-        return SoundEvents.ARMADILLO_HURT;
+        return this.isBaby() ? ModSoundEvents.BABY_DEER_HURT : ModSoundEvents.DEER_HURT;
     }
 
     @Override
     protected @Nullable SoundEvent getDeathSound() {
-        return SoundEvents.ARMADILLO_DEATH;
+        return this.isBaby() ? ModSoundEvents.BABY_DEER_DEATH : ModSoundEvents.DEER_DEATH;
     }
 
     @Override
     protected void playEatingSound() {
-        this.makeSound(SoundEvents.GOAT_EAT);
+        this.makeSound(this.isBaby() ? ModSoundEvents.BABY_DEER_EAT : ModSoundEvents.DEER_EAT);
     }
 
     @Override
     protected void playStepSound(BlockPos pos, BlockState blockState) {
-        this.playSound(SoundEvents.GOAT_STEP, 0.15f, 1.0f);
+        SoundEvent sound = this.isBaby() ? ModSoundEvents.BABY_DEER_STEP : ModSoundEvents.DEER_STEP;
+        this.playSound(sound, 0.15f, 1.0f);
+    }
+
+    public @Nullable SoundEvent getLeapingSound() {
+        return this.isBaby() ? ModSoundEvents.BABY_DEER_LEAP : ModSoundEvents.DEER_LEAP;
     }
 
     @Override
     public boolean isFood(ItemStack itemStack) {
-        return itemStack.is(BlockItemTags.BEE_FOOD.item());
+        return itemStack.is(ModItemTags.DEER_FOOD);
     }
 
     @Override

@@ -5,6 +5,7 @@ import com.brionnarte.featureful.data.tag.ModItemTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.references.BlockItemIds;
 import net.minecraft.references.ItemIds;
 import net.minecraft.tags.ItemTags;
 
@@ -17,6 +18,7 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider registries) {
+        tag(ModItemTags.DEER_FOOD).add(BlockItemIds.WILDFLOWERS.item());
         tag(ModItemTags.TRIDENTS).add(ItemIds.TRIDENT).add(ModItemIds.SUNKEN_TRIDENT);
         tag(ItemTags.BREAKS_DECORATED_POTS).add(ModItemIds.SUNKEN_TRIDENT);
     }

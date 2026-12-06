@@ -19,7 +19,9 @@ public class ModEntityTypes {
     public static final EntityType<Deer> DEER = register(
             ModEntityTypeIds.DEER,
             EntityType.Builder.of(Deer::new, MobCategory.CREATURE)
-                    .sized(0.75f, 1.4f),
+                    .sized(0.75f, 1.4f)
+                    .eyeHeight(1.3f)
+                    .clientTrackingRange(10),
             Deer.createAttributes()
     );
 
@@ -27,6 +29,7 @@ public class ModEntityTypes {
         return Registry.register(BuiltInRegistries.ENTITY_TYPE, key, builder.build(key));
     }
 
+    @SuppressWarnings("DataFlowIssue")
     private static <T extends LivingEntity> EntityType<T> register(ResourceKey<EntityType<?>> key, EntityType.Builder<T> builder, AttributeSupplier.Builder attributes) {
         EntityType<T> type = register(key, builder);
         FabricDefaultAttributeRegistry.register(type, attributes);
