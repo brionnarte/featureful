@@ -32,6 +32,8 @@ public class ModModelProvider extends FabricModelProvider {
         generateGlider(generator, ModItems.GLIDER);
         generateConchShell(generator, ModItems.CONCH_SHELL);
         generator.generateSpear(ModItems.SUNKEN_TRIDENT);
+        generator.generateFlatItem(ModItems.VENISON, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.COOKED_VENISON, ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(ModItems.MUSIC_DISC_CREEP, ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(ModItems.DEER_SPAWN_EGG, ModelTemplates.FLAT_ITEM);
     }

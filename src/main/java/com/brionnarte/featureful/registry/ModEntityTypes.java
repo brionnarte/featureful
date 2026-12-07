@@ -40,6 +40,7 @@ public class ModEntityTypes {
         Featureful.LOGGER.info("Registering Entity Types");
 
         SpawnPlacements.register(ModEntityTypes.DEER, SpawnPlacementTypes.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, Animal::checkAnimalSpawnRules);
-        BiomeModifications.addSpawn(BiomeSelectors.tag(ModBiomeTags.SPAWNS_DEER), MobCategory.CREATURE, ModEntityTypes.DEER, 10, 4, 4);
+        BiomeModifications.addSpawn(BiomeSelectors.tag(ModBiomeTags.SPAWNS_DEER), MobCategory.CREATURE, ModEntityTypes.DEER, 8, 4, 4);
+        BiomeModifications.addSpawn(BiomeSelectors.tag(ModBiomeTags.SPAWNS_RABBITS_ADDITIONALLY), MobCategory.CREATURE, EntityTypes.RABBIT, 4, 2, 3);
     }
 }

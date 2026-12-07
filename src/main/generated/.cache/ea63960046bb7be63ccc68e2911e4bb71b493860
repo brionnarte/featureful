@@ -1,0 +1,4 @@
+// 26.3	-999999999-01-01T00:00:00	Featureful/Tags for minecraft:entity_type
+f7cc9e720867f2fea58d5b0840bdce7a253ca3fe data/featureful/tags/entity_type/drops_leather_large.json
+ab54f3c97c94e4cbebaa2bdbfd4ed236db7687ec data/featureful/tags/entity_type/drops_leather_medium.json
+045a25ddf4700d366a8b8828503de04e1ae7f5c2 data/featureful/tags/entity_type/drops_leather_small.json

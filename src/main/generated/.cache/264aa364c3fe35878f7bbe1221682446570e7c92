@@ -1,0 +1,4 @@
+// 26.3	-999999999-01-01T00:00:00	Featureful/minecraft:entity Loot Table
+e4aa372384b3b17d2e6b310b1f40f06284b00b3d data/featureful/loot_table/drop_leather_large.json
+787d0f047bdf0b5bb9b14d9a5f8d8350dc689ef3 data/featureful/loot_table/drop_leather_medium.json
+a5f57b77a8f037ac418b9ac885a83f83864ce84b data/featureful/loot_table/drop_leather_small.json

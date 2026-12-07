@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": {
+      "translate": "resourcePack.featureful.leather.description"
+    },
+    "min_format": 97,
+    "max_format": 104
+  }
+}

@@ -10,7 +10,7 @@
               "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
-                "max": 3,
+                "max": 2,
                 "min": 1
               }
             },
@@ -58,7 +58,7 @@
               "enchantment": "minecraft:looting"
             }
           ],
-          "name": "minecraft:mutton"
+          "name": "featureful:venison"
         }
       ],
       "rolls": 1

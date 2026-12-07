@@ -29,9 +29,9 @@ public class DeerModel extends EntityModel<DeerRenderState> {
         this.head.yRot = state.yRot * Mth.DEG_TO_RAD;
 
         if (state.isSprinting) {
-            this.runAnimation.applyWalk(state.walkAnimationPos, state.walkAnimationSpeed, 2.0f, 2.0f);
+            this.runAnimation.applyWalk(state.walkAnimationPos, state.walkAnimationSpeed, state.isBaby ? 1.0F : 2.0f, 1.5f);
         } else {
-            this.walkAnimation.applyWalk(state.walkAnimationPos, state.walkAnimationSpeed, 2.5f, 3.0f);
+            this.walkAnimation.applyWalk(state.walkAnimationPos, state.walkAnimationSpeed, state.isBaby ? 1.5F : 2.5f, 3.0f);
         }
     }
 }

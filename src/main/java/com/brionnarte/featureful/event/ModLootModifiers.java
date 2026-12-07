@@ -43,26 +43,6 @@ import java.util.List;
 
 public class ModLootModifiers {
     public static void initialize() {
-        LootTableEvents.MODIFY.register((key, tableBuilder, source, holder) -> {
-            if (key.equals(BuiltInLootTables.BURIED_TREASURE) && source.isBuiltin()) {
-                tableBuilder.withPool(LootPool.lootPool().setRolls(ContextIntProviders.exactly(1)).add(LootItem.lootTableItem(ModItems.CONCH_SHELL).apply(SetInstrumentFunction.setInstrumentOptions(holder.lookupOrThrow(Registries.INSTRUMENT).getOrThrow(ModInstrumentTags.CONCH_SHELLS)))));
-            }
-        });
-
-        LootTableEvents.MODIFY.register((key, tableBuilder, source, holder) -> {
-            if (key.equals(BuiltInLootTables.FISHING_TREASURE) && source.isBuiltin()) {
-                tableBuilder.modifyPools(builder -> builder.add(LootItem.lootTableItem(ModItems.CONCH_SHELL).apply(SetInstrumentFunction.setInstrumentOptions(holder.lookupOrThrow(Registries.INSTRUMENT).getOrThrow(ModInstrumentTags.CONCH_SHELLS)))));
-            }
-        });
-
-
-        LootTableEvents.MODIFY.register((key, tableBuilder, source, holder) -> {
-            if (key.equals(entityTable(EntityTypes.GOAT)) && source.isBuiltin()) {
-                HolderLookup.RegistryLookup<Enchantment> enchantments = holder.lookupOrThrow(Registries.ENCHANTMENT);
-                tableBuilder.withPool(LootPool.lootPool().setRolls(ContextIntProviders.exactly(1)).add(LootItem.lootTableItem(Items.MUTTON).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2))).apply(SmeltItemFunction.smelted().when(shouldSmeltLoot(enchantments))).apply(EnchantedCountIncreaseFunction.lootingMultiplier(enchantments, ContextFloatProviders.between(0.0f, 1.0f)))));
-            }
-        });
-
         LootTableEvents.MODIFY_DROPS.register((holder, context, drops) -> {
             if (holder.is(entityTable(EntityTypes.CREEPER))) {
                 Entity entity = context.getOptional(LootContextParams.THIS_ENTITY);
@@ -71,6 +51,37 @@ public class ModLootModifiers {
                         drops.add(new ItemStack(ModItems.MUSIC_DISC_CREEP));
                     }
                 }
+                return;
+            }
+            if (holder.is(entityTable(EntityTypes.RABBIT))) {
+                drops.removeIf(stack -> stack.is(Items.RABBIT_HIDE));
+                return;
+            }
+            if (holder.is(entityTable(EntityTypes.COW))
+                    || holder.is(entityTable(EntityTypes.MOOSHROOM))
+                    || holder.is(entityTable(EntityTypes.HOGLIN))
+                    || holder.is(entityTable(EntityTypes.LLAMA))
+                    || holder.is(entityTable(EntityTypes.TRADER_LLAMA))
+                    || holder.is(entityTable(EntityTypes.HORSE))
+                    || holder.is(entityTable(EntityTypes.DONKEY))
+                    || holder.is(entityTable(EntityTypes.MULE))) {
+                drops.removeIf(stack -> stack.is(Items.LEATHER));
+            }
+        });
+
+        LootTableEvents.MODIFY.register((key, tableBuilder, source, holder) -> {
+            if (!source.isBuiltin()) return;
+            HolderLookup.RegistryLookup<Enchantment> enchantments = holder.lookupOrThrow(Registries.ENCHANTMENT);
+            if (key.equals(BuiltInLootTables.BURIED_TREASURE)) {
+                tableBuilder.withPool(LootPool.lootPool().setRolls(ContextIntProviders.exactly(1)).add(LootItem.lootTableItem(ModItems.CONCH_SHELL).apply(SetInstrumentFunction.setInstrumentOptions(holder.lookupOrThrow(Registries.INSTRUMENT).getOrThrow(ModInstrumentTags.CONCH_SHELLS)))));
+                return;
+            }
+            if (key.equals(BuiltInLootTables.FISHING_TREASURE)) {
+                tableBuilder.modifyPools(builder -> builder.add(LootItem.lootTableItem(ModItems.CONCH_SHELL).apply(SetInstrumentFunction.setInstrumentOptions(holder.lookupOrThrow(Registries.INSTRUMENT).getOrThrow(ModInstrumentTags.CONCH_SHELLS)))));
+                return;
+            }
+            if (key.equals(entityTable(EntityTypes.GOAT))) {
+                tableBuilder.withPool(LootPool.lootPool().setRolls(ContextIntProviders.exactly(1)).add(LootItem.lootTableItem(Items.MUTTON).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 2))).apply(SmeltItemFunction.smelted().when(shouldSmeltLoot(enchantments))).apply(EnchantedCountIncreaseFunction.lootingMultiplier(enchantments, ContextFloatProviders.between(0.0f, 1.0f)))));
             }
         });
     }

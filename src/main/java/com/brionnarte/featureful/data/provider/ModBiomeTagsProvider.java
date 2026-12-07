@@ -24,5 +24,10 @@ public class ModBiomeTagsProvider extends FabricTagsProvider<Biome> {
                 .add(Biomes.OLD_GROWTH_BIRCH_FOREST)
                 .add(Biomes.FLOWER_FOREST)
                 .add(Biomes.DARK_FOREST);
+        tag(ModBiomeTags.SPAWNS_RABBITS_ADDITIONALLY)
+                .add(Biomes.FOREST)
+                .add(Biomes.BIRCH_FOREST)
+                .add(Biomes.OLD_GROWTH_BIRCH_FOREST)
+                .add(Biomes.DARK_FOREST);
     }
 }

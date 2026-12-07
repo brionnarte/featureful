@@ -10,6 +10,7 @@
     "common.EntityMixin",
     "common.HappyGhastMixin",
     "common.LivingEntityMixin",
+    "common.MobMixin",
     "common.PhantomSpawnerMixin",
     "common.PhantomSweepAttackGoalMixin",
     "common.ThrownTridentMixin",

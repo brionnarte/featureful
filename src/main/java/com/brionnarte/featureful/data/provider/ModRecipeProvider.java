@@ -7,8 +7,11 @@ import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.CookingBookCategory;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
 
 import java.util.concurrent.CompletableFuture;
@@ -23,6 +26,31 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         return new RecipeProvider(recipes, advancements) {
             @Override
             public void buildRecipes() {
+                SimpleCookingRecipeBuilder.smelting(
+                                Ingredient.of(ModItems.VENISON),
+                                RecipeCategory.FOOD,
+                                CookingBookCategory.FOOD,
+                                ModItems.COOKED_VENISON,
+                                0.35f, 200
+                        )
+                        .unlockedBy(getHasName(ModItems.VENISON), has(ModItems.VENISON))
+                        .save(output);
+                SimpleCookingRecipeBuilder.smoking(
+                                Ingredient.of(ModItems.VENISON),
+                                RecipeCategory.FOOD,
+                                ModItems.COOKED_VENISON,
+                                0.35f, 200
+                        )
+                        .unlockedBy(getHasName(ModItems.VENISON), has(ModItems.VENISON))
+                        .save(output, getItemName(ModItems.COOKED_VENISON) + "_from_smoking");
+                SimpleCookingRecipeBuilder.campfireCooking(
+                                Ingredient.of(ModItems.VENISON),
+                                RecipeCategory.FOOD,
+                                ModItems.COOKED_VENISON,
+                                0.35f, 600
+                        )
+                        .unlockedBy(getHasName(ModItems.VENISON), has(ModItems.VENISON))
+                        .save(output, getItemName(ModItems.COOKED_VENISON) + "_from_campfire_cooking");
                 dyedItem(ModItems.GLIDER, "dyed_armor");
                 shaped(RecipeCategory.TRANSPORTATION, ModItems.GLIDER)
                         .pattern("###")

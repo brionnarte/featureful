@@ -21,5 +21,6 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
         tag(ModItemTags.DEER_FOOD).add(BlockItemIds.WILDFLOWERS.item());
         tag(ModItemTags.TRIDENTS).add(ItemIds.TRIDENT).add(ModItemIds.SUNKEN_TRIDENT);
         tag(ItemTags.BREAKS_DECORATED_POTS).add(ModItemIds.SUNKEN_TRIDENT);
+        tag(ItemTags.MEAT).add(ModItemIds.VENISON).add(ModItemIds.COOKED_VENISON);
     }
 }

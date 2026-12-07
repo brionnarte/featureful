@@ -1,9 +1,12 @@
 // 26.3	-999999999-01-01T00:00:00	Featureful/Model Definitions
 fb1bbfdd8171320dde0e9e7c4afd3080c64628bf assets/featureful/items/conch_shell.json
+6013d818f1943826cb4bccf6f078151b60df2f54 assets/featureful/items/cooked_venison.json
 6e6eb1527f8970606e6f8d5ed8108e8721e2f790 assets/featureful/items/deer_spawn_egg.json
 9a4110220ecd7814f7ee97039b47b46f11c8bea7 assets/featureful/items/glider.json
 4af12728428e5c73afc5afd2ffe4c834334f9a78 assets/featureful/items/music_disc_creep.json
 9b1ca0525718e1c66820a5fbbd45ddbc9a415b28 assets/featureful/items/sunken_trident.json
+5d3e7ca9862f7670c2aa71d1b77c49d4853dc0e5 assets/featureful/items/venison.json
+aa533e8c05551ed53a7c72bb14212d1f521e9004 assets/featureful/models/item/cooked_venison.json
 1145d4fd031f8d318920c6f4ba271e3af7a66eef assets/featureful/models/item/deer_spawn_egg.json
 21b45240e97e4aae7873c30288aa8c1dd686c617 assets/featureful/models/item/glider.json
 41e082159ec73ceafb0ed9f7f5ca74eafedc40e5 assets/featureful/models/item/glider_broken.json
@@ -12,3 +15,4 @@ de75a87626fd74e492bfd14b71afa5818eb41722 assets/featureful/models/item/glider_dy
 86aea9c1a641ed940cc6139ad07012c1e3179dbb assets/featureful/models/item/music_disc_creep.json
 3ec7cfefc9f0e8b8b71fd30daaef02f6470a1c1e assets/featureful/models/item/sunken_trident.json
 5e6aaf4124cc14f936d44bb5191bf8da0bbbf921 assets/featureful/models/item/sunken_trident_in_hand.json
+876ad9922b0e4202b99195a239d5705956dc5cae assets/featureful/models/item/venison.json

@@ -16,6 +16,7 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.EquipmentSlotGroup;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.food.Foods;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.*;
 import net.minecraft.world.item.enchantment.Repairable;
@@ -24,6 +25,10 @@ import java.util.Optional;
 import java.util.function.Function;
 
 public class ModItems {
+    public static final Item VENISON = register(ModItemIds.VENISON, Item::new, new Item.Properties()
+            .food(Foods.PORKCHOP));
+    public static final Item COOKED_VENISON = register(ModItemIds.COOKED_VENISON, Item::new, new Item.Properties()
+            .food(Foods.COOKED_PORKCHOP));
     public static final Item GLIDER = register(ModItemIds.GLIDER, GliderItem::new, new Item.Properties()
             .durability(60)
             .repairable(Items.PHANTOM_MEMBRANE));
