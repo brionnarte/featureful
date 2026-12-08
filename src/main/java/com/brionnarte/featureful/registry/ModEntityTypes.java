@@ -12,6 +12,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.level.levelgen.Heightmap;
 
@@ -38,6 +39,10 @@ public class ModEntityTypes {
 
     public static void initialize() {
         Featureful.LOGGER.info("Registering Entity Types");
+
+        FabricDefaultAttributeRegistry.MODIFY.register(context -> {
+            context.modify(EntityTypes.RABBIT, (_, builder) -> builder.add(Attributes.SAFE_FALL_DISTANCE, 6.0).add(Attributes.FALL_DAMAGE_MULTIPLIER, 0.5));
+        });
 
         SpawnPlacements.register(ModEntityTypes.DEER, SpawnPlacementTypes.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, Animal::checkAnimalSpawnRules);
         BiomeModifications.addSpawn(BiomeSelectors.tag(ModBiomeTags.SPAWNS_DEER), MobCategory.CREATURE, ModEntityTypes.DEER, 8, 4, 4);

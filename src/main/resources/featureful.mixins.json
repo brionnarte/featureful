@@ -3,6 +3,7 @@
   "package": "com.brionnarte.featureful.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "common.AmbientLeavesBlockSoundPlayerMixin",
     "common.ClearAllStatusEffectsConsumeEffectMixin",
     "common.ConduitBlockEntityMixin",
     "common.DrownedMixin",
@@ -17,6 +18,7 @@
     "common.TridentItemMixin"
   ],
   "client": [
+    "client.AdultRabbitModelMixin",
     "client.AvatarRendererMixin",
     "client.HumanoidMobRendererMixin",
     "client.HumanoidModelMixin",
