@@ -31,7 +31,7 @@ public class ModCreativeTabModifiers {
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register(
                 output -> {
-                    output.insertAfter(Items.COOKED_CHICKEN, ModItems.VENISON, ModItems.COOKED_VENISON);
+                    output.insertAfter(Items.COOKED_MUTTON, ModItems.VENISON, ModItems.COOKED_VENISON);
                 }
         );
 

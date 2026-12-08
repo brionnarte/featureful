@@ -53,10 +53,6 @@ public class ModLootModifiers {
                 }
                 return;
             }
-            if (holder.is(entityTable(EntityTypes.RABBIT))) {
-                drops.removeIf(stack -> stack.is(Items.RABBIT_HIDE));
-                return;
-            }
             if (holder.is(entityTable(EntityTypes.COW))
                     || holder.is(entityTable(EntityTypes.MOOSHROOM))
                     || holder.is(entityTable(EntityTypes.HOGLIN))

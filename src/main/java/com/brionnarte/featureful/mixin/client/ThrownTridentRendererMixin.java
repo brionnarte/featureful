@@ -30,7 +30,7 @@ public class ThrownTridentRendererMixin {
         if (item == null || item.isEmpty()) return;
 
         Boolean isVanillaItem = state.getData(ModRenderStateData.IS_VANILLA_ITEM);
-        if (isVanillaItem == null || !isVanillaItem || FeaturefulClient.isPackLoaded(ModBuiltinPacks.TRIDENT)) {
+        if (isVanillaItem == null || !isVanillaItem || FeaturefulClient.isPackLoaded(ModBuiltinPacks.FEATUREFUL_ART)) {
             poseStack.pushPose();
             poseStack.rotateDegrees(Axis.YP, state.yRot - 90.0f);
             poseStack.rotateDegrees(Axis.ZP, state.xRot + 225.0f);

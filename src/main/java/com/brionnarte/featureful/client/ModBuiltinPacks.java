@@ -9,14 +9,10 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
 public class ModBuiltinPacks {
-    public static final Identifier MUSIC_DISCS = Featureful.id("music_discs");
-    public static final Identifier TRIDENT = Featureful.id("trident");
-    public static final Identifier LEATHER = Featureful.id("leather");
+    public static final Identifier FEATUREFUL_ART = Featureful.id("featureful_art");
 
     public static void registerBuiltinPacks() {
         ModContainer container = FabricLoader.getInstance().getModContainer(Featureful.MOD_ID).orElseThrow();
-        ResourceLoader.registerBuiltinPack(MUSIC_DISCS, container, Component.translatable("resourcePack.featureful.music_discs.name"), PackActivationType.DEFAULT_ENABLED);
-        ResourceLoader.registerBuiltinPack(TRIDENT, container, Component.translatable("resourcePack.featureful.trident.name"), PackActivationType.DEFAULT_ENABLED);
-        ResourceLoader.registerBuiltinPack(LEATHER, container, Component.translatable("resourcePack.featureful.leather.name"), PackActivationType.DEFAULT_ENABLED);
+        ResourceLoader.registerBuiltinPack(FEATUREFUL_ART, container, Component.translatable("resourcePack.featureful_art.name"), PackActivationType.DEFAULT_ENABLED);
     }
 }

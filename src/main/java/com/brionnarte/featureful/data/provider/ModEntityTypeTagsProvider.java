@@ -18,6 +18,6 @@ public class ModEntityTypeTagsProvider extends FabricTagsProvider.EntityTypeTags
     protected void addTags(HolderLookup.Provider registries) {
         tag(ModEntityTypeTags.DROPS_LEATHER_LARGE).add(EntityTypeIds.HOGLIN);
         tag(ModEntityTypeTags.DROPS_LEATHER_MEDIUM).add(EntityTypeIds.COW).add(EntityTypeIds.MOOSHROOM);
-        tag(ModEntityTypeTags.DROPS_LEATHER_SMALL).add(EntityTypeIds.RABBIT).add(ModEntityTypeIds.DEER);
+        tag(ModEntityTypeTags.DROPS_LEATHER_SMALL).add(ModEntityTypeIds.DEER);
     }
 }

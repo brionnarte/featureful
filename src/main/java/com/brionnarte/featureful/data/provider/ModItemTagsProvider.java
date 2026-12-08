@@ -18,7 +18,7 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider registries) {
-        tag(ModItemTags.DEER_FOOD).add(BlockItemIds.WILDFLOWERS.item());
+        tag(ModItemTags.DEER_FOOD).add(BlockItemIds.WILDFLOWERS.item()).add(BlockItemIds.PINK_PETALS.item());
         tag(ModItemTags.TRIDENTS).add(ItemIds.TRIDENT).add(ModItemIds.SUNKEN_TRIDENT);
         tag(ItemTags.BREAKS_DECORATED_POTS).add(ModItemIds.SUNKEN_TRIDENT);
         tag(ItemTags.MEAT).add(ModItemIds.VENISON).add(ModItemIds.COOKED_VENISON);

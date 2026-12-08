@@ -18,6 +18,7 @@ public class ModBiomeTagsProvider extends FabricTagsProvider<Biome> {
     @Override
     protected void addTags(HolderLookup.Provider registries) {
         tag(ModBiomeTags.SPAWNS_DEER)
+                .add(Biomes.CHERRY_GROVE)
                 .add(Biomes.DAPPLED_FOREST)
                 .add(Biomes.FOREST)
                 .add(Biomes.BIRCH_FOREST)
